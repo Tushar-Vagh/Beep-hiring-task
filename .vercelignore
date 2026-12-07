@@ -1,5 +1,6 @@
 frontend/
 tests/
+.github/
 .pytest_cache/
 __pycache__/
 *.pyc
